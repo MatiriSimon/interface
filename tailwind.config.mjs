@@ -24,7 +24,7 @@ export default {
 				sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
 			},
 			boxShadow: {
-				card: '0 20px 60px -35px rgb(28 42 54 / 0.3)',
+				card: '0 20px 60px -35px rgb(91 124 153 / 0.35)',
 			},
 		},
 	},

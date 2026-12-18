@@ -12,14 +12,14 @@ const posts = (await getCollection('blog'))
 	title="Interface web and mobile developers | Digital products built for people"
 	description="We design and build web platforms, mobile apps, and payment experiences for ambitious businesses and communities in Kenya."
 >
-	<section class="hero-shell overflow-hidden bg-slate-950 text-white">
+	<section class="hero-shell overflow-hidden bg-slate-500 text-white">
 		<div class="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 sm:py-28 lg:grid-cols-[1.05fr_.95fr] lg:px-10 lg:py-32">
 			<div class="relative z-10">
-				<p class="eyebrow text-cyan-300">{business.name}</p>
+				<p class="eyebrow text-cyan-200">{business.name}</p>
 				<h1 class="mt-6 max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-					We turn your next big idea into <span class="text-cyan-300">something real.</span>
+					We turn your next big idea into <span class="text-cyan-200">something real.</span>
 				</h1>
-				<p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+				<p class="mt-6 max-w-2xl text-lg leading-8 text-slate-50">
 					Interface web and mobile developers builds useful websites, apps, and payment experiences
 					that help businesses and communities move forward.
 				</p>
@@ -27,47 +27,47 @@ const posts = (await getCollection('blog'))
 					<a class="button-primary" href="/apps">Explore our apps <span aria-hidden="true">→</span></a>
 					<a class="button-outline-light" href={business.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
 				</div>
-				<div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm text-slate-300">
-					<span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-cyan-400"></span>Web & mobile development</span>
-					<span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-cyan-400"></span>Payment integrations</span>
+				<div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 text-sm text-slate-50">
+					<span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-cyan-300"></span>Web & mobile development</span>
+					<span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-cyan-300"></span>Payment integrations</span>
 				</div>
 			</div>
 			<div class="hero-visual relative isolate mx-auto w-full max-w-xl">
-				<div class="absolute -inset-8 rounded-full bg-cyan-500/10 blur-3xl"></div>
-				<div class="relative z-10 rounded-3xl border border-white/10 bg-slate-900/95 p-5 shadow-2xl shadow-cyan-950/40 backdrop-blur sm:p-7">
-					<div class="flex items-center justify-between border-b border-white/10 pb-5">
+				<div class="absolute -inset-8 rounded-full bg-cyan-300/20 blur-3xl"></div>
+				<div class="relative z-10 rounded-3xl border border-white/20 bg-slate-700/95 p-5 shadow-2xl shadow-slate-900/25 backdrop-blur sm:p-7">
+					<div class="flex items-center justify-between border-b border-white/15 pb-5">
 						<div class="flex items-center gap-2">
-							<span class="h-2.5 w-2.5 rounded-full bg-slate-500"></span><span class="h-2.5 w-2.5 rounded-full bg-slate-400"></span><span class="h-2.5 w-2.5 rounded-full bg-cyan-400"></span>
+							<span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span><span class="h-2.5 w-2.5 rounded-full bg-slate-200"></span><span class="h-2.5 w-2.5 rounded-full bg-cyan-300"></span>
 						</div>
-						<span class="font-mono text-[11px] font-medium tracking-wide text-slate-400">interface / digital</span>
+						<span class="font-mono text-[11px] font-medium tracking-wide text-slate-200">interface / digital</span>
 					</div>
 					<div class="grid gap-4 py-6 sm:grid-cols-[1.1fr_.9fr]">
-						<div class="rounded-2xl bg-slate-800 p-5">
+						<div class="rounded-2xl bg-slate-600/90 p-5">
 							<div class="flex items-center justify-between gap-3">
-								<p class="text-xs font-semibold uppercase tracking-wider text-cyan-300">Community giving</p>
-								<span class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-2 py-1 font-mono text-[9px] text-cyan-200">WEB APP</span>
+								<p class="text-xs font-semibold uppercase tracking-wider text-cyan-200">Community giving</p>
+								<span class="rounded-full border border-cyan-200/30 bg-cyan-300/15 px-2 py-1 font-mono text-[9px] text-cyan-100">WEB APP</span>
 							</div>
 							<p class="mt-4 text-2xl font-bold">Together, we can do more.</p>
-							<div class="mt-5 h-2 rounded-full bg-slate-700"><div class="h-full w-3/5 rounded-full bg-cyan-400"></div></div>
-							<p class="mt-2 text-xs text-slate-400">KES 180,000 raised of KES 300,000</p>
+							<div class="mt-5 h-2 rounded-full bg-slate-800"><div class="h-full w-3/5 rounded-full bg-cyan-300"></div></div>
+							<p class="mt-2 text-xs text-slate-100">KES 180,000 raised of KES 300,000</p>
 						</div>
-						<div class="rounded-2xl bg-cyan-500 p-5 text-slate-950">
+						<div class="rounded-2xl bg-cyan-400 p-5 text-slate-950">
 							<p class="text-xs font-semibold uppercase tracking-wider">Designed to connect</p>
-							<div class="mt-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/70 text-3xl font-bold">+</div>
+							<div class="mt-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-white/80 text-3xl font-bold">+</div>
 							<p class="mt-5 text-sm font-semibold">Simple, secure giving from any device.</p>
 						</div>
 					</div>
-					<div class="flex items-center justify-between border-t border-white/10 pt-5">
-						<span class="flex items-center gap-2 text-sm text-slate-300"><span class="h-1.5 w-1.5 rounded-full bg-cyan-400"></span>Built around people, not complexity.</span>
-						<span class="font-mono text-xs text-slate-500">01 / 03</span>
+					<div class="flex items-center justify-between border-t border-white/15 pt-5">
+						<span class="flex items-center gap-2 text-sm text-slate-100"><span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>Built around people, not complexity.</span>
+						<span class="font-mono text-xs text-slate-200">01 / 03</span>
 					</div>
 				</div>
-				<div class="absolute -bottom-6 -left-2 z-20 rounded-2xl border border-white/10 bg-slate-800/95 px-5 py-3 shadow-xl backdrop-blur sm:-left-8">
-					<p class="font-mono text-[10px] uppercase tracking-wider text-cyan-300">Design · build · launch</p><p class="mt-1 text-sm font-semibold text-white">One thoughtful team</p>
+				<div class="absolute -bottom-6 -left-2 z-20 rounded-2xl border border-white/20 bg-slate-700/95 px-5 py-3 shadow-xl backdrop-blur sm:-left-8">
+					<p class="font-mono text-[10px] uppercase tracking-wider text-cyan-200">Design · build · launch</p><p class="mt-1 text-sm font-semibold text-white">One thoughtful team</p>
 				</div>
-				<div class="absolute -right-1 -top-5 z-20 hidden items-center gap-3 rounded-xl border border-white/10 bg-slate-900/95 px-4 py-3 shadow-xl backdrop-blur sm:flex">
-					<span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-40"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-cyan-300"></span></span>
-					<div><p class="font-mono text-[9px] uppercase tracking-[0.16em] text-slate-400">Interface / 01</p><p class="mt-0.5 text-xs font-semibold text-white">Built for real people</p></div>
+				<div class="absolute -right-1 -top-5 z-20 hidden items-center gap-3 rounded-xl border border-white/20 bg-slate-700/95 px-4 py-3 shadow-xl backdrop-blur sm:flex">
+					<span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-300 opacity-50"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-cyan-200"></span></span>
+					<div><p class="font-mono text-[9px] uppercase tracking-[0.16em] text-slate-200">Interface / 01</p><p class="mt-0.5 text-xs font-semibold text-white">Built for real people</p></div>
 				</div>
 			</div>
 		</div>
@@ -136,15 +136,15 @@ const posts = (await getCollection('blog'))
 		</div>
 	</section>
 
-	<section class="bg-slate-950 text-white">
+	<section class="banner-slate">
 		<div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.8fr_1.2fr] lg:px-10 lg:py-20">
 			<div class="self-center">
-				<p class="eyebrow text-cyan-300">Find us in Ruiru</p>
+				<p class="eyebrow text-cyan-200">Find us in Ruiru</p>
 				<h2 class="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Let's build something useful together.</h2>
-				<p class="mt-4 leading-7 text-slate-300">Based in Ruiru Town, Carrefour (Kenya), we work with people and teams who want to make a positive difference through technology.</p>
-				<a class="mt-7 inline-flex font-semibold text-cyan-300 hover:text-cyan-200" href="/contact">Get in touch <span class="ml-2" aria-hidden="true">→</span></a>
+				<p class="mt-4 leading-7 text-slate-50">Based in Ruiru Town, Carrefour (Kenya), we work with people and teams who want to make a positive difference through technology.</p>
+				<a class="mt-7 inline-flex font-semibold text-cyan-200 hover:text-cyan-100" href="/contact">Get in touch <span class="ml-2" aria-hidden="true">→</span></a>
 			</div>
-			<div class="overflow-hidden rounded-2xl border border-white/10">
+			<div class="overflow-hidden rounded-2xl border border-white/20">
 				<iframe title="Map showing Carrefour, Ruiru Town, Kenya" class="h-80 w-full sm:h-96" src="https://maps.google.com/maps?q=Carrefour%2C%20Ruiru%20Town%2C%20Kenya&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 			</div>
 		</div>
