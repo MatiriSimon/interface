@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { business } from '../data/site';
+---
+
+<BaseLayout
+	title="Contact | Interface web and mobile developers"
+	description="Contact Interface web and mobile developers in Ruiru Town, Carrefour, Kenya by WhatsApp, phone, email, or social media."
+>
+	<section class="bg-slate-950 text-white">
+		<div class="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+			<p class="eyebrow text-cyan-300">Contact</p>
+			<h1 class="mt-4 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">A good conversation is a great place to start.</h1>
+			<p class="mt-5 max-w-2xl text-lg leading-8 text-slate-300">Tell us what you are hoping to build. Reach out directly and we will be glad to talk.</p>
+		</div>
+	</section>
+	<section class="section-shell">
+		<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+			<article class="feature-card flex flex-col">
+				<div class="icon-tile" aria-hidden="true">↗</div><h2 class="mt-5 text-xl font-bold text-slate-900">WhatsApp</h2><p class="mt-2 flex-1 leading-7 text-slate-600">The fastest way to start a conversation about your project.</p>
+				<a class="text-link mt-5" href={business.whatsapp} target="_blank" rel="noopener noreferrer">Chat with us <span class="ml-2" aria-hidden="true">↗</span></a>
+			</article>
+			<article class="feature-card flex flex-col">
+				<div class="icon-tile" aria-hidden="true">☎</div><h2 class="mt-5 text-xl font-bold text-slate-900">Phone</h2><p class="mt-2 flex-1 leading-7 text-slate-600">Call us directly on {business.phone}.</p>
+				<a class="text-link mt-5" href={business.telephoneUrl}>Call {business.phone} <span class="ml-2" aria-hidden="true">↗</span></a>
+			</article>
+			<article class="feature-card flex flex-col">
+				<div class="icon-tile" aria-hidden="true">@</div><h2 class="mt-5 text-xl font-bold text-slate-900">Email</h2><p class="mt-2 flex-1 break-words leading-7 text-slate-600">Send a note with a little about what you need.</p>
+				<a class="text-link mt-5 break-all" href={business.emailUrl}>{business.email}</a>
+			</article>
+			<article class="feature-card flex flex-col">
+				<div class="icon-tile" aria-hidden="true">◎</div><h2 class="mt-5 text-xl font-bold text-slate-900">Social media</h2><p class="mt-2 flex-1 leading-7 text-slate-600">Connect with us and follow along online.</p>
+				<div class="mt-5 flex flex-wrap gap-2">
+					<a class="text-link text-sm" href={business.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
+					<!-- TODO: Replace the placeholder YouTube channel URL when the channel is available. -->
+					<a class="text-link text-sm" href={business.youtube} target="_blank" rel="noopener noreferrer">YouTube</a>
+					<!-- TODO: Replace the placeholder X handle with the official profile. -->
+					<a class="text-link text-sm" href={business.x} target="_blank" rel="noopener noreferrer">X</a>
+				</div>
+			</article>
+		</div>
+		<div class="mt-8 rounded-2xl border border-cyan-200 bg-cyan-50 p-5 text-sm leading-7 text-slate-700 sm:p-6">
+			<p><strong class="text-slate-900">No forms or accounts needed.</strong> Reach us immediately via WhatsApp or email—there is no signup and no contact form to submit.</p>
+		</div>
+	</section>
+	<section class="bg-slate-50">
+		<div class="section-shell">
+			<div class="mb-7 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+				<div><p class="eyebrow">Our location</p><h2 class="mt-2 text-3xl font-bold tracking-tight text-slate-900">Find us in Ruiru Town.</h2></div>
+				<p class="text-slate-600">{business.location}</p>
+			</div>
+			<div class="overflow-hidden rounded-3xl border border-slate-200 shadow-card">
+				<iframe title="Map showing Carrefour, Ruiru Town, Kenya" class="h-80 w-full sm:h-[28rem]" src="https://maps.google.com/maps?q=Carrefour%2C%20Ruiru%20Town%2C%20Kenya&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+			</div>
+		</div>
+	</section>
+</BaseLayout>

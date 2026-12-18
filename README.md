@@ -1,46 +1,34 @@
-# Astro Starter Kit: Basics
+# Interface web and mobile developers
+
+A statically generated Astro website for Interface web and mobile developers. The site uses Tailwind CSS, Astro Content Collections for the blog, and contains no server-side forms, APIs, accounts, or database.
+
+## Development
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev
+npm run build
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The production build is written to `dist/` and can be deployed to any static hosting provider.
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
+## Project structure
 
 ```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+src/
+├── components/       # Shared header, footer, and WhatsApp action
+├── content/
+│   ├── blog/         # Markdown articles
+│   └── config.ts     # Blog collection schema
+├── data/site.ts      # Business details and reusable service/app data
+├── layouts/          # Shared page layout and metadata
+├── pages/            # Static routes and generated blog detail pages
+└── styles/           # Tailwind base styles and reusable components
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Add blog posts as Markdown files in `src/content/blog/` with `title`, `description`, `pubDate`, and `category` frontmatter.
 
-## 🧞 Commands
+## Before launch
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Replace the placeholder destinations in the fundraising app pages with the production web app and Google Play URLs. Update the YouTube and X profile URLs in `src/data/site.ts` when those profiles are ready.

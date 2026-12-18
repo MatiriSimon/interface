@@ -1,0 +1,84 @@
+---
+import { business } from '../data/site';
+const currentPath = Astro.url.pathname;
+const isAppsPage = currentPath.startsWith('/apps');
+const navItems = [
+	{ label: 'Home', href: '/' },
+	{ label: 'Services', href: '/services' },
+	{ label: 'Blog', href: '/blog' },
+	{ label: 'About', href: '/about' },
+	{ label: 'Contact', href: '/contact' },
+];
+---
+
+<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur" transition:persist="site-header">
+	<div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-8 lg:px-10">
+		<a class="flex min-w-0 items-center gap-3" href="/" aria-label="Interface web and mobile developers home">
+			<span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-slate-950 text-lg font-black text-cyan-300">i.</span>
+			<span class="min-w-0">
+				<span class="block truncate text-sm font-bold leading-tight text-slate-900 sm:text-base">Interface</span>
+				<span class="hidden text-[11px] leading-tight text-slate-500 sm:block">Web & mobile developers</span>
+			</span>
+		</a>
+
+		<nav class="hidden items-center gap-1 lg:flex" aria-label="Main navigation">
+			<a class="nav-link" data-nav-path="/" aria-current={currentPath === '/' ? 'page' : undefined} href="/">Home</a>
+			<a class="nav-link" data-nav-path="/services" aria-current={currentPath === '/services/' || currentPath === '/services' ? 'page' : undefined} href="/services">Services</a>
+			<details class="group relative">
+				<summary data-apps-nav class:list={['nav-link flex cursor-pointer list-none items-center gap-2', isAppsPage && 'bg-cyan-50 text-cyan-800']}>
+					Apps <span class="text-xs transition group-open:rotate-180" aria-hidden="true">⌄</span>
+				</summary>
+				<div class="absolute left-0 top-full mt-2 w-72 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+					<a class="block rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-cyan-50 hover:text-cyan-800" href="/apps">All apps</a>
+					<a class="block rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-cyan-50 hover:text-cyan-800" href="/apps/fundraising-web">Fundraising Web App <span class="mt-1 block text-xs font-normal text-slate-500">Next.js platform</span></a>
+					<a class="block rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-cyan-50 hover:text-cyan-800" href="/apps/fundraising-mobile">Fundraising Mobile App <span class="mt-1 block text-xs font-normal text-slate-500">Android experience</span></a>
+				</div>
+			</details>
+			<a class="nav-link" data-nav-path="/blog" aria-current={currentPath.startsWith('/blog') ? 'page' : undefined} href="/blog">Blog</a>
+			<a class="nav-link" data-nav-path="/about" aria-current={currentPath === '/about/' || currentPath === '/about' ? 'page' : undefined} href="/about">About</a>
+			<a class="nav-link" data-nav-path="/contact" aria-current={currentPath === '/contact/' || currentPath === '/contact' ? 'page' : undefined} href="/contact">Contact</a>
+		</nav>
+
+		<div class="hidden items-center gap-3 lg:flex">
+			<a class="button-primary min-h-10 rounded-lg px-4 py-2 text-sm" href={business.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+		</div>
+
+		<details class="group relative lg:hidden">
+			<summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-xl border border-slate-200 text-xl text-slate-800 hover:bg-slate-50" aria-label="Toggle navigation menu">
+				<span class="group-open:hidden" aria-hidden="true">☰</span><span class="hidden group-open:inline" aria-hidden="true">×</span>
+			</summary>
+			<nav class="absolute right-0 top-full mt-3 max-h-[80vh] w-[min(20rem,calc(100vw-2.5rem))] overflow-auto rounded-2xl border border-slate-200 bg-white p-3 shadow-xl" aria-label="Mobile navigation">
+				{navItems.slice(0, 2).map((item) => <a class="block rounded-xl px-4 py-3 font-semibold text-slate-700 hover:bg-cyan-50" data-nav-path={item.href} href={item.href}>{item.label}</a>)}
+				<div class="px-4 pb-1 pt-3 text-xs font-bold uppercase tracking-wider text-slate-400">Apps</div>
+				<a class="block rounded-xl px-4 py-3 font-semibold text-slate-700 hover:bg-cyan-50" href="/apps">All apps</a>
+				<a class="block rounded-xl px-4 py-3 pl-7 text-sm text-slate-600 hover:bg-cyan-50" href="/apps/fundraising-web">Fundraising Web App (Next.js)</a>
+				<a class="block rounded-xl px-4 py-3 pl-7 text-sm text-slate-600 hover:bg-cyan-50" href="/apps/fundraising-mobile">Fundraising Mobile App (Android)</a>
+				{navItems.slice(2).map((item) => <a class="block rounded-xl px-4 py-3 font-semibold text-slate-700 hover:bg-cyan-50" data-nav-path={item.href} href={item.href}>{item.label}</a>)}
+				<a class="button-primary mt-2 w-full" href={business.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+			</nav>
+		</details>
+	</div>
+</header>
+
+<script>
+	const updateNavigation = () => {
+		const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+
+		document.querySelectorAll<HTMLAnchorElement>('[data-nav-path]').forEach((link) => {
+			const path = link.dataset.navPath ?? '/';
+			const isActive = path === '/' ? pathname === '/' : pathname === path || pathname.startsWith(`${path}/`);
+			if (isActive) link.setAttribute('aria-current', 'page');
+			else link.removeAttribute('aria-current');
+		});
+
+		const appsLink = document.querySelector<HTMLElement>('[data-apps-nav]');
+		const isAppsPage = pathname.startsWith('/apps');
+		appsLink?.classList.toggle('bg-cyan-50', isAppsPage);
+		appsLink?.classList.toggle('text-cyan-800', isAppsPage);
+		document.querySelectorAll<HTMLDetailsElement>('header details').forEach((menu) => {
+			menu.open = false;
+		});
+	};
+
+	document.addEventListener('astro:page-load', updateNavigation);
+</script>

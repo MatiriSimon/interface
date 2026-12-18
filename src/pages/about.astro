@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { business } from '../data/site';
+
+const principles = [
+	['Understand before building', 'We begin by listening to the people behind a project and the people it is meant to serve.'],
+	['Keep it useful', 'We favor clear, approachable experiences and practical features over unnecessary complexity.'],
+	['Build for the long run', 'We care about responsive design, maintainable technology, and thoughtful details that make a product dependable.'],
+];
+---
+
+<BaseLayout
+	title="About Us | Interface web and mobile developers"
+	description="Learn about Interface web and mobile developers, a digital product team based in Ruiru Town, Kenya."
+>
+	<section class="bg-slate-950 text-white">
+		<div class="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+			<p class="eyebrow text-cyan-300">About Interface</p>
+			<h1 class="mt-4 max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl">Good technology starts with understanding people.</h1>
+			<p class="mt-5 max-w-2xl text-lg leading-8 text-slate-300">We are Interface web and mobile developers, a software development company based in {business.location}. We help turn ideas into straightforward, useful digital products.</p>
+		</div>
+	</section>
+	<section class="section-shell">
+		<div class="grid gap-12 md:grid-cols-[.8fr_1.2fr]">
+			<div><p class="eyebrow">Our story</p><h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900">Technology with a human point of view.</h2></div>
+			<div class="space-y-5 leading-8 text-slate-600">
+				<p>Interface web and mobile developers was created to help businesses and communities bring useful ideas to life. We work across web development, mobile applications, product design, and payment experiences—always with the needs of the people using the product in mind.</p>
+				<p>Our work includes fundraising experiences that help people share a cause and connect with supporters. We approach every project with curiosity, care, and a focus on making technology feel clear and accessible.</p>
+			</div>
+		</div>
+	</section>
+	<section class="bg-slate-50">
+		<div class="section-shell">
+			<div class="section-heading"><p class="eyebrow">Our mission</p><h2 class="section-title mt-3">Make good ideas easier to act on.</h2><p class="section-copy">We want more people to have access to useful, well-made digital tools—whether they are growing a business, supporting a cause, or connecting a community.</p></div>
+			<div class="mt-12 grid gap-5 md:grid-cols-3">
+				{principles.map(([title, copy]) => <article class="feature-card"><div class="icon-tile" aria-hidden="true">✦</div><h3 class="mt-5 text-xl font-bold text-slate-900">{title}</h3><p class="mt-3 leading-7 text-slate-600">{copy}</p></article>)}
+			</div>
+		</div>
+	</section>
+	<section class="section-shell">
+		<div class="grid gap-10 md:grid-cols-2">
+			<div><p class="eyebrow">Our technology focus</p><h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900">Modern tools, chosen with purpose.</h2><p class="mt-4 leading-7 text-slate-600">We work with modern web and mobile technologies—including Next.js, Astro, React, React Native, and Android development—to match the right approach to your product and goals.</p></div>
+			<div class="rounded-3xl bg-slate-950 p-8 text-white sm:p-10"><p class="eyebrow text-cyan-300">Why work with us</p><ul class="mt-5 space-y-4 text-slate-300"><li class="flex gap-3"><span class="text-cyan-300">✓</span>Direct, approachable communication.</li><li class="flex gap-3"><span class="text-cyan-300">✓</span>One team for design and development.</li><li class="flex gap-3"><span class="text-cyan-300">✓</span>Solutions tailored to your actual needs.</li><li class="flex gap-3"><span class="text-cyan-300">✓</span>A local team based in Ruiru, Kenya.</li></ul></div>
+		</div>
+	</section>
+</BaseLayout>

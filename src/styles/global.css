@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply m-0 bg-white font-sans text-slate-800 antialiased;
+}
+
+::selection {
+	@apply bg-cyan-200 text-slate-950;
+}
+
+@layer components {
+	.section-shell {
+		@apply mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24;
+	}
+
+	.section-heading {
+		@apply mx-auto max-w-2xl text-center;
+	}
+
+	.section-title {
+		@apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl;
+	}
+
+	.section-copy {
+		@apply mt-4 text-lg leading-8 text-slate-600;
+	}
+
+	.eyebrow {
+		@apply text-xs font-bold uppercase tracking-[0.18em] text-cyan-700;
+	}
+
+	.button-primary {
+		@apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-cyan-500 px-6 py-3 text-center font-bold text-slate-950 transition hover:bg-cyan-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400;
+	}
+
+	.button-outline-light {
+		@apply inline-flex min-h-12 items-center justify-center rounded-xl border border-white/20 px-6 py-3 text-center font-semibold text-white transition hover:border-white/50 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400;
+	}
+
+	.button-secondary {
+		@apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3 text-center font-semibold text-slate-800 transition hover:border-cyan-300 hover:bg-cyan-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-500;
+	}
+
+	.text-link {
+		@apply inline-flex items-center font-semibold text-cyan-700 transition hover:text-cyan-900;
+	}
+
+	.feature-card {
+		@apply rounded-2xl border border-slate-200 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:border-cyan-200 sm:p-8;
+	}
+
+	.icon-tile {
+		@apply flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-lg font-bold text-cyan-700;
+	}
+
+	.blog-card {
+		@apply flex flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-7;
+	}
+
+	.app-card {
+		@apply overflow-hidden rounded-3xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:shadow-card;
+	}
+
+	.app-art {
+		@apply flex min-h-64 items-center justify-center overflow-hidden p-8;
+	}
+}
+
+.hero-shell {
+	position: relative;
+	isolation: isolate;
+	background-color: #111b23;
+	background-image:
+		linear-gradient(rgb(148 163 184 / 0.055) 1px, transparent 1px),
+		linear-gradient(90deg, rgb(148 163 184 / 0.055) 1px, transparent 1px),
+		radial-gradient(ellipse at 82% 15%, rgb(8 145 178 / 0.24), transparent 38%),
+		radial-gradient(ellipse at 12% 100%, rgb(8 145 178 / 0.12), transparent 40%);
+	background-size: 52px 52px, 52px 52px, auto, auto;
+}
+
+.hero-shell::after {
+	position: absolute;
+	z-index: 0;
+	inset: 0;
+	pointer-events: none;
+	content: '';
+	background: linear-gradient(90deg, rgb(17 27 35 / 0.94) 0%, rgb(17 27 35 / 0.72) 48%, transparent 100%);
+}
+
+.hero-visual::before {
+	position: absolute;
+	z-index: 0;
+	inset: 10% 3%;
+	border: 1px solid rgb(103 232 249 / 0.18);
+	border-radius: 2rem;
+	content: '';
+	transform: rotate(4deg);
+}
+
+.hero-visual::after {
+	position: absolute;
+	z-index: 0;
+	top: 17%;
+	right: 2%;
+	width: 6px;
+	height: 6px;
+	border-radius: 9999px;
+	background: #67e8f9;
+	box-shadow: 0 0 16px rgb(34 211 238 / 0.8);
+	content: '';
+}
+
+@media (max-width: 1023px) {
+	.hero-shell::after {
+		background: linear-gradient(180deg, rgb(17 27 35 / 0.85) 0%, rgb(17 27 35 / 0.52) 48%, transparent 100%);
+	}
+}
+
+.app-art-web {
+	background: linear-gradient(135deg, #cffafe 0%, #f8fafc 50%, #e2e8f0 100%);
+}
+
+.app-art-mobile {
+	background: linear-gradient(135deg, #cffafe 0%, #ecfeff 52%, #e2e8f0 100%);
+}
+
+.app-window {
+	@apply w-full max-w-xs rounded-2xl border border-white/80 bg-white p-5 shadow-xl shadow-slate-900/10;
+}
+
+.mobile-window {
+	@apply w-36 rounded-[2rem] border-[5px] border-slate-900 bg-white p-3 shadow-xl;
+}
+
+.nav-link {
+	@apply rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-cyan-800;
+}
+
+.prose :where(a):not(:where([class~="not-prose"] *)) {
+	@apply font-medium text-cyan-700 no-underline hover:underline;
+}

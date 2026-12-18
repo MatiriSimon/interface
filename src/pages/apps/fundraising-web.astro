@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { business } from '../../data/site';
+
+const highlights = [
+	['Campaign pages that tell a story', 'Give each cause a clear space to share its purpose, updates, and funding goal.'],
+	['Built for real-world causes', 'Support medical needs, education initiatives, and community projects with a flexible campaign experience.'],
+	['Responsive from the start', 'A considered layout makes browsing and contributing comfortable on phones, tablets, and desktops.'],
+	['A simpler path to support', 'Keep the steps to learn about a cause and take action clear and easy to follow.'],
+];
+---
+
+<BaseLayout
+	title="Fundraising Web App | Interface web and mobile developers"
+	description="Explore our responsive fundraising web platform for medical, education, and community causes."
+>
+	<section class="overflow-hidden bg-slate-950 text-white">
+		<div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.05fr_.95fr] lg:px-10 lg:py-24">
+			<div>
+				<a class="text-sm font-semibold text-cyan-300 hover:text-cyan-200" href="/apps">← All apps</a>
+				<p class="eyebrow mt-8 text-cyan-300">Fundraising / Web</p>
+				<h1 class="mt-4 text-4xl font-bold tracking-tight sm:text-5xl">Good causes deserve a clear way to grow.</h1>
+				<p class="mt-5 text-lg leading-8 text-slate-300">A responsive fundraising web platform designed to help people share their needs, reach supporters, and build momentum around the causes that matter.</p>
+				<div class="mt-8 flex flex-col gap-3 sm:flex-row">
+					<!-- TODO: Replace the placeholder with the live Next.js fundraising web app URL. -->
+					<a class="button-primary" href="#nextjs-app-url" target="_blank" rel="noopener noreferrer">Visit Web App <span aria-hidden="true">↗</span></a>
+					<a class="button-outline-light" href={business.whatsapp} target="_blank" rel="noopener noreferrer">Request a demo on WhatsApp</a>
+				</div>
+			</div>
+			<div class="app-art app-art-web min-h-[22rem] rounded-3xl">
+				<div class="app-window max-w-sm">
+					<div class="flex justify-between"><span class="h-2 w-14 rounded bg-slate-200"></span><span class="h-2 w-8 rounded bg-cyan-200"></span></div>
+					<div class="mt-6 h-28 rounded-xl bg-gradient-to-br from-cyan-100 to-slate-100"></div>
+					<p class="mt-5 text-lg font-bold text-slate-900">Help a community learn</p>
+					<p class="mt-2 text-xs leading-5 text-slate-500">A brighter future starts with opportunity.</p>
+					<div class="mt-5 h-2 rounded-full bg-slate-100"><div class="h-full w-2/3 rounded-full bg-cyan-500"></div></div>
+					<div class="mt-5 h-9 rounded-lg bg-cyan-500"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section class="section-shell">
+		<div class="section-heading"><p class="eyebrow">Made for shared purpose</p><h2 class="section-title mt-3">A more human fundraising experience.</h2><p class="section-copy">A platform concept that keeps the focus on the cause while making it easier for supporters to understand how they can help.</p></div>
+		<div class="mt-12 grid gap-5 sm:grid-cols-2">
+			{highlights.map(([title, copy], index) => (
+				<article class="feature-card"><p class="eyebrow">0{index + 1}</p><h3 class="mt-3 text-xl font-bold text-slate-900">{title}</h3><p class="mt-3 leading-7 text-slate-600">{copy}</p></article>
+			))}
+		</div>
+	</section>
+	<section class="bg-cyan-50">
+		<div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-12 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
+			<div><p class="eyebrow">Want to see it in action?</p><h2 class="mt-2 text-2xl font-bold text-slate-900">Talk with us about the web platform.</h2></div>
+			<a class="button-primary" href={business.whatsapp} target="_blank" rel="noopener noreferrer">Learn more on WhatsApp <span aria-hidden="true">→</span></a>
+		</div>
+	</section>
+</BaseLayout>
