@@ -14,7 +14,7 @@ const posts = (await getCollection('blog'))
 >
 	<section class="hero-shell overflow-hidden bg-slate-500 text-white">
 		<div class="hero-atmosphere" aria-hidden="true">
-			<span class="hero-orb hero-orb--cyan"></span>
+			<span class="hero-orb hero-orb--neon"></span>
 			<span class="hero-orb hero-orb--teal"></span>
 			<span class="hero-orb hero-orb--slate"></span>
 		</div>
@@ -25,18 +25,18 @@ const posts = (await getCollection('blog'))
 			<rect width="100%" height="100%" filter="url(#hero-paper-grain)" />
 		</svg>
 		<svg class="hero-waves" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" preserveAspectRatio="none">
-			<g fill="none" stroke="#22d3ee" stroke-width="1.25" vector-effect="non-scaling-stroke">
+			<g fill="none" stroke="#39ff14" stroke-width="1.25" vector-effect="non-scaling-stroke">
 				<path d="M-80 154 C 140 70 320 78 510 158 S 850 242 1035 155 S 1310 76 1520 150" opacity="0.2" />
 				<path d="M-80 179 C 140 95 320 103 510 183 S 850 267 1035 180 S 1310 101 1520 175" opacity="0.14" />
 				<path d="M-80 204 C 140 120 320 128 510 208 S 850 292 1035 205 S 1310 126 1520 200" opacity="0.1" />
 			</g>
-			<g fill="none" stroke="#06b6d4" stroke-width="1.25" vector-effect="non-scaling-stroke">
+			<g fill="none" stroke="#39ff14" stroke-width="1.25" vector-effect="non-scaling-stroke">
 				<path d="M-80 590 C 150 674 330 666 520 586 S 850 502 1040 589 S 1310 668 1520 594" opacity="0.18" />
 				<path d="M-80 615 C 150 699 330 691 520 611 S 850 527 1040 614 S 1310 693 1520 619" opacity="0.12" />
 			</g>
 		</svg>
 		<svg class="hero-tech" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" preserveAspectRatio="none">
-			<g fill="none" stroke="#22d3ee" stroke-width="1" vector-effect="non-scaling-stroke">
+			<g fill="none" stroke="#39ff14" stroke-width="1" vector-effect="non-scaling-stroke">
 				<path d="M0 86h76l30 30h74m-180 16h52l22 22h48" opacity="0.18" />
 				<path d="M0 268h92l24-24h42l28-28h56m-242 72h66l22 22h80" opacity="0.14" />
 				<path d="M0 548h58l28 28h82l24 24h48m-240-4h52l22 22h56" opacity="0.14" />
@@ -44,14 +44,14 @@ const posts = (await getCollection('blog'))
 				<path d="M1440 646h-96l-28-28h-54l-22-22h-58m258 70h-58l-24-24h-42" opacity="0.16" />
 				<path d="M1224 0v72l24 24v54m26-150v54l-20 20" opacity="0.12" />
 			</g>
-			<g fill="none" stroke="#06b6d4" stroke-width="1" vector-effect="non-scaling-stroke">
+			<g fill="none" stroke="#39ff14" stroke-width="1" vector-effect="non-scaling-stroke">
 				<circle cx="1250" cy="390" r="68" opacity="0.18" />
 				<circle cx="1250" cy="390" r="86" stroke-dasharray="2 8" opacity="0.22" />
 				<circle cx="1250" cy="390" r="104" opacity="0.1" />
 				<path d="M1250 286v32m0 144v32m-104-104h32m144 0h32m-178-74 22 22m104 104 22 22m0-148-22 22m-104 104-22 22" opacity="0.18" />
 				<path d="M1184 390h-34m166 0h-34m-32-66v-34m0 200v-34" opacity="0.24" />
 			</g>
-			<g fill="#22d3ee">
+			<g fill="#39ff14">
 				<circle cx="180" cy="116" r="2" opacity="0.38" />
 				<circle cx="242" cy="288" r="2" opacity="0.32" />
 				<circle cx="208" cy="600" r="2" opacity="0.32" />
@@ -202,8 +202,8 @@ const posts = (await getCollection('blog'))
 <style>
 	.hero-shell {
 		background-image:
-			radial-gradient(ellipse at 82% 15%, rgb(34 211 238 / 0.32), transparent 42%),
-			radial-gradient(ellipse at 12% 100%, rgb(6 182 212 / 0.24), transparent 44%),
+			radial-gradient(ellipse at 82% 15%, rgb(57 255 20 / 0.32), transparent 42%),
+			radial-gradient(ellipse at 12% 100%, rgb(43 208 0 / 0.24), transparent 44%),
 			radial-gradient(ellipse at 42% 42%, rgb(73 101 127 / 0.18), transparent 56%),
 			radial-gradient(ellipse at 95% 88%, rgb(91 124 153 / 0.2), transparent 48%);
 		background-size: 100% 100%;
@@ -230,16 +230,16 @@ const posts = (await getCollection('blog'))
 		opacity: 0.55;
 	}
 
-	.hero-orb--cyan {
+	.hero-orb--neon {
 		top: -50%;
 		left: -18%;
-		background: radial-gradient(ellipse, rgb(34 211 238 / 0.28), transparent 68%);
+		background: radial-gradient(ellipse, rgb(57 255 20 / 0.28), transparent 68%);
 	}
 
 	.hero-orb--teal {
 		top: -34%;
 		right: -20%;
-		background: radial-gradient(ellipse, rgb(6 182 212 / 0.24), transparent 68%);
+		background: radial-gradient(ellipse, rgb(43 208 0 / 0.24), transparent 68%);
 	}
 
 	.hero-orb--slate {
@@ -286,7 +286,7 @@ const posts = (await getCollection('blog'))
 			filter: blur(84px);
 		}
 
-		.hero-orb--cyan {
+		.hero-orb--neon {
 			top: -18%;
 			left: -40%;
 		}
